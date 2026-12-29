@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class HandbookAssistantApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(HandbookAssistantApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(HandbookAssistantApplication.class, args);
+    }
 
 }
