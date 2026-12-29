@@ -1,3 +1,8 @@
 spring:
   application:
     name: handbook-assistant
+
+  datasource:
+    url: jdbc:postgresql://localhost:5436/handbook
+    username: ${HANDBOOK_DB_USERNAME:handbook}
+    password: ${HANDBOOK_DB_PASSWORD:secret}
