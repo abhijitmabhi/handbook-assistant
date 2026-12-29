@@ -19,3 +19,6 @@ spring:
         dimensions: 768
         index-type: HNSW
         distance-type: COSINE_DISTANCE
+
+handbook:
+  dir: ${HANDBOOK_PATH:file:./data/handbook}
