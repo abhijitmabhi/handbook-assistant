@@ -6,3 +6,16 @@ spring:
     url: jdbc:postgresql://localhost:5436/handbook
     username: ${HANDBOOK_DB_USERNAME:handbook}
     password: ${HANDBOOK_DB_PASSWORD:secret}
+
+  ai:
+    ollama:
+      init:
+        pull-model-strategy: never
+      embedding:
+        model: nomic-embed-text:v1.5
+    vectorstore:
+      pgvector:
+        initialize-schema: true
+        dimensions: 768
+        index-type: HNSW
+        distance-type: COSINE_DISTANCE
